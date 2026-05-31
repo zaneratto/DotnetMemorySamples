@@ -1,0 +1,14 @@
+C:\Estudos\MemoryNet\ClassVsStruc\bin\Debug\net8.0\ClassVsStruc.exe
+C:\Estudos\MemoryNet\ClassVsStruc\bin\Debug\net8.0\ClassVsStruc.deps.json
+C:\Estudos\MemoryNet\ClassVsStruc\bin\Debug\net8.0\ClassVsStruc.runtimeconfig.json
+C:\Estudos\MemoryNet\ClassVsStruc\bin\Debug\net8.0\ClassVsStruc.dll
+C:\Estudos\MemoryNet\ClassVsStruc\bin\Debug\net8.0\ClassVsStruc.pdb
+C:\Estudos\MemoryNet\ClassVsStruc\obj\Debug\net8.0\ClassVsStruc.GeneratedMSBuildEditorConfig.editorconfig
+C:\Estudos\MemoryNet\ClassVsStruc\obj\Debug\net8.0\ClassVsStruc.AssemblyInfoInputs.cache
+C:\Estudos\MemoryNet\ClassVsStruc\obj\Debug\net8.0\ClassVsStruc.AssemblyInfo.cs
+C:\Estudos\MemoryNet\ClassVsStruc\obj\Debug\net8.0\ClassVsStruc.csproj.CoreCompileInputs.cache
+C:\Estudos\MemoryNet\ClassVsStruc\obj\Debug\net8.0\ClassVsStruc.dll
+C:\Estudos\MemoryNet\ClassVsStruc\obj\Debug\net8.0\refint\ClassVsStruc.dll
+C:\Estudos\MemoryNet\ClassVsStruc\obj\Debug\net8.0\ClassVsStruc.pdb
+C:\Estudos\MemoryNet\ClassVsStruc\obj\Debug\net8.0\ClassVsStruc.genruntimeconfig.cache
+C:\Estudos\MemoryNet\ClassVsStruc\obj\Debug\net8.0\ref\ClassVsStruc.dll

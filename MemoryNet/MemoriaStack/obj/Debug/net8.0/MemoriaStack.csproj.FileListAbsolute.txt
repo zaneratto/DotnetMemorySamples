@@ -1,0 +1,14 @@
+C:\Estudos\MemoryNet\MemoriaStack\obj\Debug\net8.0\MemoriaStack.GeneratedMSBuildEditorConfig.editorconfig
+C:\Estudos\MemoryNet\MemoriaStack\obj\Debug\net8.0\MemoriaStack.AssemblyInfoInputs.cache
+C:\Estudos\MemoryNet\MemoriaStack\obj\Debug\net8.0\MemoriaStack.AssemblyInfo.cs
+C:\Estudos\MemoryNet\MemoriaStack\obj\Debug\net8.0\MemoriaStack.csproj.CoreCompileInputs.cache
+C:\Estudos\MemoryNet\MemoriaStack\bin\Debug\net8.0\MemoriaStack.exe
+C:\Estudos\MemoryNet\MemoriaStack\bin\Debug\net8.0\MemoriaStack.deps.json
+C:\Estudos\MemoryNet\MemoriaStack\bin\Debug\net8.0\MemoriaStack.runtimeconfig.json
+C:\Estudos\MemoryNet\MemoriaStack\bin\Debug\net8.0\MemoriaStack.dll
+C:\Estudos\MemoryNet\MemoriaStack\bin\Debug\net8.0\MemoriaStack.pdb
+C:\Estudos\MemoryNet\MemoriaStack\obj\Debug\net8.0\MemoriaStack.dll
+C:\Estudos\MemoryNet\MemoriaStack\obj\Debug\net8.0\refint\MemoriaStack.dll
+C:\Estudos\MemoryNet\MemoriaStack\obj\Debug\net8.0\MemoriaStack.pdb
+C:\Estudos\MemoryNet\MemoriaStack\obj\Debug\net8.0\MemoriaStack.genruntimeconfig.cache
+C:\Estudos\MemoryNet\MemoriaStack\obj\Debug\net8.0\ref\MemoriaStack.dll

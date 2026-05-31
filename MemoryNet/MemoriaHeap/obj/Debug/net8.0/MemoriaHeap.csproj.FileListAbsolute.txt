@@ -1,0 +1,14 @@
+C:\Estudos\MemoryNet\MemoriaHeap\obj\Debug\net8.0\MemoriaHeap.GeneratedMSBuildEditorConfig.editorconfig
+C:\Estudos\MemoryNet\MemoriaHeap\obj\Debug\net8.0\MemoriaHeap.AssemblyInfoInputs.cache
+C:\Estudos\MemoryNet\MemoriaHeap\obj\Debug\net8.0\MemoriaHeap.AssemblyInfo.cs
+C:\Estudos\MemoryNet\MemoriaHeap\obj\Debug\net8.0\MemoriaHeap.csproj.CoreCompileInputs.cache
+C:\Estudos\MemoryNet\MemoriaHeap\bin\Debug\net8.0\MemoriaHeap.exe
+C:\Estudos\MemoryNet\MemoriaHeap\bin\Debug\net8.0\MemoriaHeap.deps.json
+C:\Estudos\MemoryNet\MemoriaHeap\bin\Debug\net8.0\MemoriaHeap.runtimeconfig.json
+C:\Estudos\MemoryNet\MemoriaHeap\bin\Debug\net8.0\MemoriaHeap.dll
+C:\Estudos\MemoryNet\MemoriaHeap\bin\Debug\net8.0\MemoriaHeap.pdb
+C:\Estudos\MemoryNet\MemoriaHeap\obj\Debug\net8.0\MemoriaHeap.dll
+C:\Estudos\MemoryNet\MemoriaHeap\obj\Debug\net8.0\refint\MemoriaHeap.dll
+C:\Estudos\MemoryNet\MemoriaHeap\obj\Debug\net8.0\MemoriaHeap.pdb
+C:\Estudos\MemoryNet\MemoriaHeap\obj\Debug\net8.0\MemoriaHeap.genruntimeconfig.cache
+C:\Estudos\MemoryNet\MemoriaHeap\obj\Debug\net8.0\ref\MemoriaHeap.dll
